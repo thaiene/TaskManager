@@ -1,0 +1,22 @@
+<mat-toolbar color="primary" class="toolbar">
+  <!-- Botão menu (só aparece no mobile) -->
+  <button mat-icon-button (click)="toggleSidenav.emit()" class="show-mobile">
+    <mat-icon>menu</mat-icon>
+  </button>
+
+  <!-- Título -->
+  <span class="title">📋 TaskManager</span>
+
+  <!-- Espaçador flex -->
+  <span class="spacer"></span>
+
+  <!-- Botão sair (desktop) -->
+  <button mat-raised-button color="warn" class="hide-mobile" (click)="logout()">
+    Sair
+  </button>
+
+  <!-- Ícone sair (mobile) -->
+  <button mat-icon-button color="warn" class="show-mobile" (click)="logout()">
+    <mat-icon>logout</mat-icon>
+  </button>
+</mat-toolbar>

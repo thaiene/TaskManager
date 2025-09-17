@@ -1,0 +1,17 @@
+mat-nav-list {
+  height: 100%;
+  background-color: #f9f9f9;
+  padding-top: 20px;
+}
+
+a.active {
+  font-weight: bold;
+  color: #3f51b5;
+  background: rgba(63, 81, 181, 0.1);
+  border-radius: 8px;
+}
+
+mat-nav-list a mat-icon {
+  margin-right: 8px;
+  color: #9c27b0;
+}

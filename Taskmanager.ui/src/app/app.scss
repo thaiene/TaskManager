@@ -1,0 +1,46 @@
+.toolbar-spacer {
+  flex: 1 1 auto;
+}
+
+.content {
+  padding: 20px;
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+:host {
+  display: block;
+  height: 100vh;
+}
+
+mat-sidenav-container {
+  height: 100vh;
+}
+
+mat-sidenav {
+  width: 250px;
+  background-color: #f5f5f5;
+}
+
+mat-sidenav-content {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  background-color: #fafafa;
+}
+
+mat-nav-list a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+}
+
+mat-nav-list mat-icon {
+  margin-right: 8px;
+}

@@ -1,0 +1,28 @@
+.sidenav-container {
+  height: 100vh;
+  background: #fafafa; // cor base global
+}
+
+mat-sidenav {
+  width: 220px;
+  background: #f9f9f9;
+}
+
+mat-sidenav-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #fafafa; // fundo contínuo
+}
+
+.dashboard {
+  flex: 1;
+  padding: 30px;
+  background: #f7f3fb;
+}
+
+@media (max-width: 768px) {
+  mat-sidenav-container, mat-sidenav-content, mat-sidenav {
+    height: 100vh;
+  }
+}

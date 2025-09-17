@@ -1,0 +1,43 @@
+<div class="form-wrapper">
+  <mat-card class="form-card">
+    <mat-card-header>
+      <mat-card-title>
+        {{ isEdit ? '✏️ Editar Tarefa' : '➕ Nova Tarefa' }}
+      </mat-card-title>
+    </mat-card-header>
+
+    <mat-card-content>
+      <form (ngSubmit)="onSubmit()" class="task-form">
+
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Título</mat-label>
+          <input matInput [(ngModel)]="task.title" name="title" required>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Descrição</mat-label>
+          <textarea matInput rows="4" [(ngModel)]="task.description" name="description" required></textarea>
+        </mat-form-field>
+
+        <mat-form-field appearance="outline" class="full-width">
+          <mat-label>Status</mat-label>
+          <mat-select [(ngModel)]="task.status" name="status">
+            <mat-option value="Pendente">🟠 Pendente</mat-option>
+            <mat-option value="Em Andamento">🔵 Em Andamento</mat-option>
+            <mat-option value="Concluída">🟢 Concluída</mat-option>
+          </mat-select>
+        </mat-form-field>
+
+        <div class="btn-group">
+          <button mat-raised-button color="primary" class="btn-lg">
+            {{ isEdit ? 'Atualizar' : 'Criar' }}
+          </button>
+          <button mat-stroked-button color="warn" type="button" (click)="cancel()">
+            Cancelar
+          </button>
+        </div>
+
+      </form>
+    </mat-card-content>
+  </mat-card>
+</div>

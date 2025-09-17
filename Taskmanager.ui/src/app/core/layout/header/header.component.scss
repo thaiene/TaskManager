@@ -1,0 +1,50 @@
+.toolbar {
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  background: linear-gradient(135deg, #3f51b5, #b979de);
+  color: white;
+}
+
+/* Título */
+.title {
+  font-weight: bold;
+  font-size: 18px;
+
+  @media (max-width: 768px) {
+    font-size: 16px; /* título menor no mobile */
+  }
+}
+
+/* Espaçador flex */
+.spacer {
+  flex: 1 1 auto;
+}
+
+/* Ícones */
+mat-icon {
+  font-size: 22px;
+}
+
+/* Controle de visibilidade responsiva */
+.show-mobile {
+  display: none;
+}
+
+.hide-mobile {
+  display: inline-flex;
+}
+
+@media (max-width: 768px) {
+  .show-mobile {
+    display: inline-flex;
+  }
+
+  .hide-mobile {
+    display: none;
+  }
+
+  .toolbar {
+    padding: 0 8px; /* menos padding em telas pequenas */
+  }
+}
